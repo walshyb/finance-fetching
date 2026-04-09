@@ -1,0 +1,15 @@
+# ============================================================
+# requirements.txt
+# Install all of these by running:
+#   pip install -r requirements.txt
+# ============================================================
+
+yfinance>=0.2.36          # Free stock price data (Yahoo Finance)
+pandas>=2.0.0             # Data manipulation library (like Excel, but in Python)
+sqlalchemy>=2.0.0         # Connects Python to MySQL
+mysql-connector-python>=8.0.0  # MySQL driver
+python-dotenv>=1.0.0      # Reads your .env credentials file safely
+requests>=2.31.0          # Makes web requests (to fetch S&P 500 list, etc.)
+beautifulsoup4>=4.12.0    # Parses web pages (used to get S&P 500 list from Wikipedia)
+lxml>=4.9.0               # Required by beautifulsoup4 for parsing
+tqdm>=4.66.0              # Shows progress bars while fetching data
