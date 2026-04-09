@@ -18,7 +18,7 @@ This project fetches financial data and stores it in a local MySQL database so y
    (salary, bonus, stock awards, options — the works).
 4. Why MySQL? Downloading 500 stocks of data every time they run an analysis would be slow and risk getting blocked. Download once, store in MySQL, query in seconds forever after.
 5. Survivorship bias note in the README — academically important for grad school work.
-6. The run order is: pip install -r requirements.txt → copy .env.example to .env → python setup_database.py → python wrds_version.py → python query_examples.py
+6. The run order is: `pip install -r requirements.txt` → copy `.env.example` to `.env` → `python setup_database.py` → `python wrds_version.py` → `python query_examples.py`
 
 ---
 
